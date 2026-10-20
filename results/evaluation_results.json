@@ -1,0 +1,518 @@
+{
+  "bm25": {
+    "recall@5": 0.8,
+    "mrr@5": 0.5889,
+    "questions": 15,
+    "details": [
+      {
+        "question": "How do I debug a pod that keeps crashing or restarting?",
+        "first_relevant_rank": 2,
+        "retrieved_paths": [
+          "content/en/docs/tasks/debug/debug-application/debug-running-pod.md",
+          "content/en/docs/tasks/debug/debug-application/debug-pods.md",
+          "content/en/docs/tasks/debug/debug-cluster/_index.md",
+          "content/en/docs/tasks/debug/debug-application/debug-service.md",
+          "content/en/docs/reference/kubectl/generated/kubectl_debug/_index.md"
+        ]
+      },
+      {
+        "question": "What should I check when a container's liveness probe keeps failing?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes.md",
+          "content/en/docs/concepts/workloads/pods/probes.md",
+          "content/en/docs/reference/networking/virtual-ips.md",
+          "content/en/docs/concepts/workloads/pods/pod-lifecycle.md",
+          "content/en/docs/reference/node/what-happens-on-restart.md"
+        ]
+      },
+      {
+        "question": "Why can a Service not reach the expected Pods?",
+        "first_relevant_rank": 4,
+        "retrieved_paths": [
+          "content/en/docs/concepts/services-networking/network-policies.md",
+          "content/en/docs/tasks/administer-cluster/nodelocaldns.md",
+          "content/en/docs/concepts/workloads/controllers/daemonset.md",
+          "content/en/docs/tasks/debug/debug-application/debug-service.md",
+          "content/en/docs/concepts/workloads/controllers/replicationcontroller.md"
+        ]
+      },
+      {
+        "question": "How can I troubleshoot DNS resolution inside a cluster?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/tasks/administer-cluster/dns-debugging-resolution.md",
+          "content/en/docs/concepts/services-networking/dns-pod-service.md",
+          "content/en/docs/tasks/debug/debug-application/debug-running-pod.md",
+          "content/en/docs/concepts/overview/components.md",
+          "content/en/docs/tasks/administer-cluster/dns-custom-nameservers.md"
+        ]
+      },
+      {
+        "question": "How do I roll back a Deployment after a bad update?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/tasks/run-application/update-deployment-rolling.md",
+          "content/en/docs/tutorials/stateless-application/canary-deployment.md",
+          "content/en/docs/reference/kubectl/generated/kubectl_rollout/kubectl_rollout_undo.md",
+          "content/en/docs/tutorials/kubernetes-basics/update/update-intro.md",
+          "content/en/docs/concepts/workloads/controllers/deployment.md"
+        ]
+      },
+      {
+        "question": "How do I use a ConfigMap as environment variables in a Pod?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/tasks/configure-pod-container/configure-pod-configmap.md",
+          "content/en/docs/concepts/configuration/configmap.md",
+          "content/en/docs/tasks/inject-data-application/define-environment-variable-container.md",
+          "content/en/docs/tutorials/configuration/updating-configuration-via-a-configmap.md",
+          "content/en/docs/tasks/inject-data-application/distribute-credentials-secure.md"
+        ]
+      },
+      {
+        "question": "What happens if I update a Secret used as an environment variable?",
+        "first_relevant_rank": 4,
+        "retrieved_paths": [
+          "content/en/docs/tasks/inject-data-application/distribute-credentials-secure.md",
+          "content/en/docs/reference/kubernetes-api/core/pod-v1.md",
+          "content/en/docs/reference/kubectl/generated/kubectl_set/kubectl_set_env.md",
+          "content/en/docs/concepts/configuration/secret.md",
+          "content/en/docs/reference/glossary/secret.md"
+        ]
+      },
+      {
+        "question": "Why is a PersistentVolumeClaim still Pending?",
+        "first_relevant_rank": null,
+        "retrieved_paths": [
+          "content/en/docs/tasks/administer-cluster/quota-api-object.md",
+          "content/en/docs/reference/kubernetes-api/core/persistent-volume-claim-v1.md",
+          "content/en/docs/tasks/administer-cluster/change-pv-reclaim-policy.md",
+          "content/en/docs/tutorials/stateful-application/zookeeper.md",
+          "content/en/docs/reference/kubernetes-api/core/persistent-volume-v1.md"
+        ]
+      },
+      {
+        "question": "How do node memory or disk pressure cause pod eviction?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/scheduling-eviction/node-pressure-eviction.md",
+          "content/en/docs/reference/glossary/node-pressure-eviction.md",
+          "content/en/docs/concepts/workloads/pods/pod-qos.md",
+          "content/en/docs/concepts/scheduling-eviction/taint-and-toleration.md",
+          "content/en/docs/reference/instrumentation/understand-psi-metrics.md"
+        ]
+      },
+      {
+        "question": "How do resource requests affect horizontal pod autoscaling?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale.md",
+          "content/en/docs/concepts/cluster-administration/node-autoscaling.md",
+          "content/en/docs/tasks/debug/debug-cluster/resource-metrics-pipeline.md",
+          "content/en/docs/concepts/workloads/autoscaling/vertical-pod-autoscale.md",
+          "content/en/docs/tasks/run-application/update-deployment-rolling.md"
+        ]
+      },
+      {
+        "question": "How can a NetworkPolicy block traffic between pods?",
+        "first_relevant_rank": 3,
+        "retrieved_paths": [
+          "content/en/docs/tasks/administer-cluster/network-policy-provider/kube-router-network-policy.md",
+          "content/en/docs/reference/kubernetes-api/networking/network-policy-v1.md",
+          "content/en/docs/concepts/services-networking/network-policies.md",
+          "content/en/docs/concepts/security/multi-tenancy.md",
+          "content/en/docs/reference/glossary/network-policy.md"
+        ]
+      },
+      {
+        "question": "What is the difference between readiness and liveness probes?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/workloads/pods/probes.md",
+          "content/en/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes.md",
+          "content/en/docs/reference/command-line-tools-reference/feature-gates/GRPCContainerProbeTLS.md",
+          "content/en/docs/reference/command-line-tools-reference/feature-gates/H2CContainerProbe.md",
+          "content/en/docs/concepts/workloads/pods/pod-lifecycle.md"
+        ]
+      },
+      {
+        "question": "How do I attach to a running pod to inspect its container?",
+        "first_relevant_rank": 2,
+        "retrieved_paths": [
+          "content/en/docs/reference/kubectl/generated/kubectl_attach/_index.md",
+          "content/en/docs/tasks/debug/debug-application/debug-running-pod.md",
+          "content/en/docs/reference/kubectl/generated/kubectl_exec/_index.md",
+          "content/en/docs/reference/kubectl/_index.md",
+          "content/en/docs/reference/kubectl/quick-reference.md"
+        ]
+      },
+      {
+        "question": "What determines which pods receive traffic from a Service?",
+        "first_relevant_rank": null,
+        "retrieved_paths": [
+          "content/en/docs/concepts/services-networking/service-traffic-policy.md",
+          "content/en/docs/reference/kubernetes-api/core/service-v1.md",
+          "content/en/docs/reference/networking/virtual-ips.md",
+          "content/en/docs/tutorials/kubernetes-basics/expose/expose-intro.md",
+          "content/en/docs/concepts/services-networking/network-policies.md"
+        ]
+      },
+      {
+        "question": "What does a Pod's CrashLoopBackOff state mean?",
+        "first_relevant_rank": null,
+        "retrieved_paths": [
+          "content/en/docs/setup/production-environment/tools/kubeadm/troubleshooting-kubeadm.md",
+          "content/en/docs/reference/command-line-tools-reference/feature-gates/KubeletCrashLoopBackOffMax.md",
+          "content/en/docs/tutorials/security/seccomp.md",
+          "content/en/docs/tasks/run-application/configure-pdb.md",
+          "content/en/docs/tasks/debug/debug-application/debug-init-containers.md"
+        ]
+      }
+    ]
+  },
+  "dense": {
+    "recall@5": 0.9333,
+    "mrr@5": 0.7556,
+    "questions": 15,
+    "details": [
+      {
+        "question": "How do I debug a pod that keeps crashing or restarting?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/workloads/pods/pod-lifecycle.md",
+          "content/en/docs/tasks/debug/debug-application/debug-pods.md",
+          "content/en/docs/tasks/debug/debug-application/debug-running-pod.md",
+          "content/en/docs/tasks/debug/debug-cluster/windows.md",
+          "content/en/docs/tasks/debug/debug-application/determine-reason-pod-failure.md"
+        ]
+      },
+      {
+        "question": "What should I check when a container's liveness probe keeps failing?",
+        "first_relevant_rank": 2,
+        "retrieved_paths": [
+          "content/en/docs/concepts/workloads/pods/pod-lifecycle.md",
+          "content/en/docs/concepts/workloads/pods/probes.md",
+          "content/en/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes.md",
+          "content/en/docs/tutorials/stateful-application/zookeeper.md",
+          "content/en/docs/reference/kubernetes-api/core/pod-v1.md"
+        ]
+      },
+      {
+        "question": "Why can a Service not reach the expected Pods?",
+        "first_relevant_rank": 3,
+        "retrieved_paths": [
+          "content/en/docs/tasks/debug/debug-application/debug-pods.md",
+          "content/en/docs/reference/kubernetes-api/core/pod-v1.md",
+          "content/en/docs/tasks/debug/debug-application/debug-service.md",
+          "content/en/docs/concepts/configuration/manage-resources-containers.md",
+          "content/en/docs/tasks/debug/debug-application/debug-running-pod.md"
+        ]
+      },
+      {
+        "question": "How can I troubleshoot DNS resolution inside a cluster?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/tasks/administer-cluster/dns-debugging-resolution.md",
+          "content/en/docs/concepts/services-networking/dns-pod-service.md",
+          "content/en/docs/concepts/architecture/_index.md",
+          "content/en/docs/tasks/administer-cluster/nodelocaldns.md",
+          "content/en/docs/tasks/access-application-cluster/configure-dns-cluster.md"
+        ]
+      },
+      {
+        "question": "How do I roll back a Deployment after a bad update?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/tasks/run-application/update-deployment-rolling.md",
+          "content/en/docs/concepts/workloads/controllers/deployment.md",
+          "content/en/docs/tutorials/kubernetes-basics/update/update-intro.md",
+          "content/en/docs/tutorials/stateless-application/canary-deployment.md",
+          "content/en/docs/reference/kubectl/generated/kubectl_rollout/_index.md"
+        ]
+      },
+      {
+        "question": "How do I use a ConfigMap as environment variables in a Pod?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/configuration/configmap.md",
+          "content/en/docs/tasks/configure-pod-container/configure-pod-configmap.md",
+          "content/en/docs/tutorials/configuration/updating-configuration-via-a-configmap.md",
+          "content/en/docs/reference/kubernetes-api/core/pod-v1.md",
+          "content/en/docs/tasks/inject-data-application/define-environment-variable-container.md"
+        ]
+      },
+      {
+        "question": "What happens if I update a Secret used as an environment variable?",
+        "first_relevant_rank": 2,
+        "retrieved_paths": [
+          "content/en/docs/tasks/inject-data-application/distribute-credentials-secure.md",
+          "content/en/docs/concepts/configuration/secret.md",
+          "content/en/docs/reference/kubernetes-api/core/pod-v1.md",
+          "content/en/docs/tasks/configmap-secret/managing-secret-using-kubectl.md",
+          "content/en/docs/tasks/configmap-secret/managing-secret-using-config-file.md"
+        ]
+      },
+      {
+        "question": "Why is a PersistentVolumeClaim still Pending?",
+        "first_relevant_rank": 2,
+        "retrieved_paths": [
+          "content/en/docs/reference/kubernetes-api/core/persistent-volume-claim-v1.md",
+          "content/en/docs/concepts/storage/persistent-volumes.md",
+          "content/en/docs/concepts/storage/volumes.md",
+          "content/en/docs/tutorials/configuration/configure-persistent-volume-storage.md",
+          "content/en/docs/tasks/administer-cluster/quota-api-object.md"
+        ]
+      },
+      {
+        "question": "How do node memory or disk pressure cause pod eviction?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/scheduling-eviction/node-pressure-eviction.md",
+          "content/en/docs/reference/glossary/node-pressure-eviction.md",
+          "content/en/docs/tasks/administer-cluster/reserve-compute-resources.md",
+          "content/en/docs/concepts/cluster-administration/swap-memory-management.md",
+          "content/en/docs/reference/node/what-happens-on-restart.md"
+        ]
+      },
+      {
+        "question": "How do resource requests affect horizontal pod autoscaling?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale.md",
+          "content/en/docs/concepts/cluster-administration/node-autoscaling.md",
+          "content/en/docs/concepts/workloads/autoscaling/vertical-pod-autoscale.md",
+          "content/en/docs/reference/command-line-tools-reference/feature-gates/InPlacePodLevelResourcesVerticalScaling.md",
+          "content/en/docs/concepts/workloads/management.md"
+        ]
+      },
+      {
+        "question": "How can a NetworkPolicy block traffic between pods?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/services-networking/network-policies.md",
+          "content/en/docs/reference/kubernetes-api/networking/network-policy-v1.md",
+          "content/en/docs/concepts/security/application-security-checklist.md",
+          "content/en/docs/reference/glossary/network-policy.md",
+          "content/en/docs/reference/networking/virtual-ips.md"
+        ]
+      },
+      {
+        "question": "What is the difference between readiness and liveness probes?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/workloads/pods/probes.md",
+          "content/en/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes.md",
+          "content/en/docs/tutorials/stateful-application/zookeeper.md",
+          "content/en/docs/concepts/workloads/pods/pod-lifecycle.md",
+          "content/en/docs/reference/kubernetes-api/core/pod-v1.md"
+        ]
+      },
+      {
+        "question": "How do I attach to a running pod to inspect its container?",
+        "first_relevant_rank": 2,
+        "retrieved_paths": [
+          "content/en/docs/reference/kubectl/generated/kubectl_attach/_index.md",
+          "content/en/docs/tasks/debug/debug-application/debug-running-pod.md",
+          "content/en/docs/tasks/configure-pod-container/image-volumes.md",
+          "content/en/docs/reference/kubectl/quick-reference.md",
+          "content/en/docs/concepts/workloads/pods/pod-lifecycle.md"
+        ]
+      },
+      {
+        "question": "What determines which pods receive traffic from a Service?",
+        "first_relevant_rank": null,
+        "retrieved_paths": [
+          "content/en/docs/reference/networking/virtual-ips.md",
+          "content/en/docs/concepts/services-networking/network-policies.md",
+          "content/en/docs/reference/glossary/service.md",
+          "content/en/docs/concepts/services-networking/_index.md",
+          "content/en/docs/tasks/debug/debug-application/debug-running-pod.md"
+        ]
+      },
+      {
+        "question": "What does a Pod's CrashLoopBackOff state mean?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/workloads/pods/pod-lifecycle.md",
+          "content/en/docs/concepts/workloads/controllers/job.md",
+          "content/en/docs/setup/production-environment/tools/kubeadm/troubleshooting-kubeadm.md",
+          "content/en/docs/concepts/containers/images.md",
+          "content/en/docs/tasks/job/pod-failure-policy.md"
+        ]
+      }
+    ]
+  },
+  "hybrid": {
+    "recall@5": 0.9333,
+    "mrr@5": 0.7222,
+    "questions": 15,
+    "details": [
+      {
+        "question": "How do I debug a pod that keeps crashing or restarting?",
+        "first_relevant_rank": 2,
+        "retrieved_paths": [
+          "content/en/docs/tasks/debug/debug-application/debug-running-pod.md",
+          "content/en/docs/tasks/debug/debug-application/debug-pods.md",
+          "content/en/docs/concepts/workloads/pods/pod-lifecycle.md",
+          "content/en/docs/tasks/debug/debug-cluster/_index.md",
+          "content/en/docs/tasks/debug/debug-application/debug-service.md"
+        ]
+      },
+      {
+        "question": "What should I check when a container's liveness probe keeps failing?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/workloads/pods/probes.md",
+          "content/en/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes.md",
+          "content/en/docs/concepts/workloads/pods/pod-lifecycle.md",
+          "content/en/docs/reference/node/what-happens-on-restart.md",
+          "content/en/docs/reference/kubernetes-api/core/pod-v1.md"
+        ]
+      },
+      {
+        "question": "Why can a Service not reach the expected Pods?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/tasks/debug/debug-application/debug-service.md",
+          "content/en/docs/tasks/debug/debug-application/debug-pods.md",
+          "content/en/docs/concepts/services-networking/network-policies.md",
+          "content/en/docs/tasks/administer-cluster/nodelocaldns.md",
+          "content/en/docs/concepts/workloads/controllers/daemonset.md"
+        ]
+      },
+      {
+        "question": "How can I troubleshoot DNS resolution inside a cluster?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/tasks/administer-cluster/dns-debugging-resolution.md",
+          "content/en/docs/concepts/services-networking/dns-pod-service.md",
+          "content/en/docs/concepts/services-networking/service.md",
+          "content/en/docs/tasks/administer-cluster/dns-custom-nameservers.md",
+          "content/en/docs/tutorials/services/connect-applications-service.md"
+        ]
+      },
+      {
+        "question": "How do I roll back a Deployment after a bad update?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/tasks/run-application/update-deployment-rolling.md",
+          "content/en/docs/tutorials/stateless-application/canary-deployment.md",
+          "content/en/docs/concepts/workloads/controllers/deployment.md",
+          "content/en/docs/tutorials/kubernetes-basics/update/update-intro.md",
+          "content/en/docs/reference/kubectl/generated/kubectl_rollout/kubectl_rollout_undo.md"
+        ]
+      },
+      {
+        "question": "How do I use a ConfigMap as environment variables in a Pod?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/tasks/configure-pod-container/configure-pod-configmap.md",
+          "content/en/docs/concepts/configuration/configmap.md",
+          "content/en/docs/tutorials/configuration/updating-configuration-via-a-configmap.md",
+          "content/en/docs/reference/kubernetes-api/core/pod-v1.md",
+          "content/en/docs/tasks/inject-data-application/define-environment-variable-container.md"
+        ]
+      },
+      {
+        "question": "What happens if I update a Secret used as an environment variable?",
+        "first_relevant_rank": 2,
+        "retrieved_paths": [
+          "content/en/docs/tasks/inject-data-application/distribute-credentials-secure.md",
+          "content/en/docs/concepts/configuration/secret.md",
+          "content/en/docs/concepts/security/secrets-good-practices.md",
+          "content/en/docs/tasks/inject-data-application/define-environment-variable-via-file.md",
+          "content/en/docs/reference/kubectl/generated/kubectl_set/kubectl_set_env.md"
+        ]
+      },
+      {
+        "question": "Why is a PersistentVolumeClaim still Pending?",
+        "first_relevant_rank": 3,
+        "retrieved_paths": [
+          "content/en/docs/reference/kubernetes-api/core/persistent-volume-claim-v1.md",
+          "content/en/docs/tasks/administer-cluster/quota-api-object.md",
+          "content/en/docs/concepts/storage/persistent-volumes.md",
+          "content/en/docs/concepts/storage/volumes.md",
+          "content/en/docs/tasks/administer-cluster/change-pv-reclaim-policy.md"
+        ]
+      },
+      {
+        "question": "How do node memory or disk pressure cause pod eviction?",
+        "first_relevant_rank": 2,
+        "retrieved_paths": [
+          "content/en/docs/reference/glossary/node-pressure-eviction.md",
+          "content/en/docs/concepts/scheduling-eviction/node-pressure-eviction.md",
+          "content/en/docs/tasks/administer-cluster/reserve-compute-resources.md",
+          "content/en/docs/concepts/cluster-administration/swap-memory-management.md",
+          "content/en/docs/concepts/workloads/pods/pod-qos.md"
+        ]
+      },
+      {
+        "question": "How do resource requests affect horizontal pod autoscaling?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale.md",
+          "content/en/docs/concepts/workloads/autoscaling/vertical-pod-autoscale.md",
+          "content/en/docs/concepts/cluster-administration/node-autoscaling.md",
+          "content/en/docs/reference/command-line-tools-reference/feature-gates/InPlacePodLevelResourcesVerticalScaling.md",
+          "content/en/docs/concepts/workloads/management.md"
+        ]
+      },
+      {
+        "question": "How can a NetworkPolicy block traffic between pods?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/services-networking/network-policies.md",
+          "content/en/docs/reference/kubernetes-api/networking/network-policy-v1.md",
+          "content/en/docs/concepts/security/application-security-checklist.md",
+          "content/en/docs/concepts/security/multi-tenancy.md",
+          "content/en/docs/reference/glossary/network-policy.md"
+        ]
+      },
+      {
+        "question": "What is the difference between readiness and liveness probes?",
+        "first_relevant_rank": 1,
+        "retrieved_paths": [
+          "content/en/docs/concepts/workloads/pods/probes.md",
+          "content/en/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes.md",
+          "content/en/docs/concepts/workloads/pods/pod-lifecycle.md",
+          "content/en/docs/tutorials/stateful-application/zookeeper.md",
+          "content/en/docs/reference/command-line-tools-reference/feature-gates/GRPCContainerProbeTLS.md"
+        ]
+      },
+      {
+        "question": "How do I attach to a running pod to inspect its container?",
+        "first_relevant_rank": 2,
+        "retrieved_paths": [
+          "content/en/docs/reference/kubectl/generated/kubectl_attach/_index.md",
+          "content/en/docs/tasks/debug/debug-application/debug-running-pod.md",
+          "content/en/docs/reference/kubectl/quick-reference.md",
+          "content/en/docs/concepts/workloads/pods/pod-lifecycle.md",
+          "content/en/docs/tasks/configure-pod-container/image-volumes.md"
+        ]
+      },
+      {
+        "question": "What determines which pods receive traffic from a Service?",
+        "first_relevant_rank": null,
+        "retrieved_paths": [
+          "content/en/docs/reference/networking/virtual-ips.md",
+          "content/en/docs/concepts/services-networking/service-traffic-policy.md",
+          "content/en/docs/reference/kubernetes-api/core/service-v1.md",
+          "content/en/docs/tutorials/kubernetes-basics/expose/expose-intro.md",
+          "content/en/docs/tutorials/stateless-application/canary-deployment.md"
+        ]
+      },
+      {
+        "question": "What does a Pod's CrashLoopBackOff state mean?",
+        "first_relevant_rank": 2,
+        "retrieved_paths": [
+          "content/en/docs/setup/production-environment/tools/kubeadm/troubleshooting-kubeadm.md",
+          "content/en/docs/concepts/workloads/pods/pod-lifecycle.md",
+          "content/en/docs/reference/command-line-tools-reference/feature-gates/KubeletCrashLoopBackOffMax.md",
+          "content/en/docs/tasks/run-application/configure-pdb.md",
+          "content/en/docs/tasks/debug/debug-application/debug-init-containers.md"
+        ]
+      }
+    ]
+  }
+}

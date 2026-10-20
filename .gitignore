@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+node_modules/
+.DS_Store
+data/chunks.jsonl
+data/chunks.manifest.json
+data/kubernetes-website/
+data/*.sqlite
+data/*.npy
+data/*.building

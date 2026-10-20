@@ -1,0 +1,10 @@
+# Exact noninteractive commands from a fresh checkout; no GPU or API key required.
+setup_commands:
+  - "python -m pip install -r requirements.txt"
+run_commands:
+  - "python -m src.main ingest"
+  - "python -m src.main index"
+  - "python -m src.main ask 'How do I debug a pod that keeps restarting?' --mode hybrid --k 5"
+  - "python -m src.main evaluate"
+test_commands:
+  - "python -m unittest discover -s tests -v"

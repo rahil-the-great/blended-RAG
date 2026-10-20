@@ -1,0 +1,6 @@
+{
+  "documents": 1286,
+  "chunks": 11462,
+  "output": "data/chunks.jsonl",
+  "source_commit": "1ad9080d7d3ddd79e955b7dd653711c8f2caedb8"
+}

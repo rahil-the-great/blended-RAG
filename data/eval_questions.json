@@ -1,0 +1,17 @@
+[
+  {"question":"How do I debug a pod that keeps crashing or restarting?","relevant_paths":["content/en/docs/tasks/debug/debug-application/debug-pods.md","content/en/docs/concepts/workloads/pods/pod-lifecycle.md"]},
+  {"question":"What should I check when a container's liveness probe keeps failing?","relevant_paths":["content/en/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes.md","content/en/docs/concepts/workloads/pods/probes.md"]},
+  {"question":"Why can a Service not reach the expected Pods?","relevant_paths":["content/en/docs/tasks/debug/debug-application/debug-service.md","content/en/docs/concepts/services-networking/service.md"]},
+  {"question":"How can I troubleshoot DNS resolution inside a cluster?","relevant_paths":["content/en/docs/tasks/administer-cluster/dns-debugging-resolution.md"]},
+  {"question":"How do I roll back a Deployment after a bad update?","relevant_paths":["content/en/docs/tasks/run-application/update-deployment-rolling.md","content/en/docs/concepts/workloads/controllers/deployment.md"]},
+  {"question":"How do I use a ConfigMap as environment variables in a Pod?","relevant_paths":["content/en/docs/tasks/configure-pod-container/configure-pod-configmap.md","content/en/docs/concepts/configuration/configmap.md"]},
+  {"question":"What happens if I update a Secret used as an environment variable?","relevant_paths":["content/en/docs/concepts/configuration/secret.md"]},
+  {"question":"Why is a PersistentVolumeClaim still Pending?","relevant_paths":["content/en/docs/concepts/storage/persistent-volumes.md"]},
+  {"question":"How do node memory or disk pressure cause pod eviction?","relevant_paths":["content/en/docs/concepts/scheduling-eviction/node-pressure-eviction.md"]},
+  {"question":"How do resource requests affect horizontal pod autoscaling?","relevant_paths":["content/en/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale.md"]},
+  {"question":"How can a NetworkPolicy block traffic between pods?","relevant_paths":["content/en/docs/concepts/services-networking/network-policies.md"]},
+  {"question":"What is the difference between readiness and liveness probes?","relevant_paths":["content/en/docs/concepts/workloads/pods/probes.md","content/en/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes.md"]},
+  {"question":"How do I attach to a running pod to inspect its container?","relevant_paths":["content/en/docs/tasks/debug/debug-application/debug-running-pod.md","content/en/docs/tasks/debug/debug-application/get-shell-running-container.md"]},
+  {"question":"What determines which pods receive traffic from a Service?","relevant_paths":["content/en/docs/concepts/services-networking/service.md","content/en/docs/tasks/debug/debug-application/debug-service.md"]},
+  {"question":"What does a Pod's CrashLoopBackOff state mean?","relevant_paths":["content/en/docs/concepts/workloads/pods/pod-lifecycle.md","content/en/docs/tasks/debug/debug-application/debug-pods.md"]}
+]
